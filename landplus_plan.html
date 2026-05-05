@@ -1,0 +1,2027 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LANDPLUS 经营战略计划书 2025-2028</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@400;700&display=swap');
+
+  :root {
+    --primary: #1a2744;
+    --accent: #c8a85a;
+    --accent2: #2563a8;
+    --bg: #f5f4f0;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #666;
+    --border: #e0ddd5;
+    --danger: #c0392b;
+    --success: #1e7e34;
+    --warn: #b8860b;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Noto Sans SC', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .cover {
+    background: var(--primary);
+    color: white;
+    padding: 60px 48px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    border: 1px solid rgba(200,168,90,0.3);
+    border-radius: 50%;
+  }
+
+  .cover::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 40%;
+    width: 200px; height: 200px;
+    border: 1px solid rgba(200,168,90,0.15);
+    border-radius: 50%;
+  }
+
+  .cover-tag {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .cover h1 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+
+  .cover h1 span { color: var(--accent); }
+
+  .cover-sub {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 40px;
+  }
+
+  .cover-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .cover-stat {
+    padding: 20px;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .cover-stat .num {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent);
+    font-family: 'Noto Serif SC', serif;
+  }
+
+  .cover-stat .label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 4px;
+  }
+
+  nav {
+    background: var(--primary);
+    border-top: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  nav button {
+    background: none;
+    border: none;
+    color: rgba(255,255,255,0.5);
+    padding: 14px 18px;
+    font-size: 12px;
+    font-family: 'Noto Sans SC', sans-serif;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+    border-bottom: 2px solid transparent;
+  }
+
+  nav button:hover { color: white; }
+  nav button.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+    background: rgba(200,168,90,0.06);
+  }
+
+  .container { max-width: 960px; margin: 0 auto; padding: 40px 24px; }
+
+  section { display: none; }
+  section.active { display: block; }
+
+  h2 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 8px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--accent);
+  }
+
+  h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--primary);
+    margin: 28px 0 12px;
+  }
+
+  h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 20px 0 8px;
+  }
+
+  p { margin-bottom: 10px; color: var(--text); }
+
+  .section-intro {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 16px;
+  }
+
+  .card-accent {
+    border-left: 3px solid var(--accent);
+  }
+
+  .card-danger { border-left: 3px solid var(--danger); }
+  .card-success { border-left: 3px solid var(--success); }
+  .card-info { border-left: 3px solid var(--accent2); }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .metric {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+
+  .metric .num {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: 'Noto Serif SC', serif;
+    color: var(--primary);
+  }
+
+  .metric .unit { font-size: 13px; color: var(--accent); }
+  .metric .label { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+  .phase-bar {
+    display: flex;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 56px;
+  }
+
+  .phase-seg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 11px;
+    color: white;
+    font-weight: 500;
+  }
+
+  .phase-seg .p-name { font-size: 10px; opacity: 0.8; }
+  .phase-seg .p-num { font-size: 16px; font-family: 'Noto Serif SC'; }
+
+  .timeline {
+    position: relative;
+    padding-left: 28px;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px; top: 0; bottom: 0;
+    width: 1px;
+    background: var(--border);
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 20px;
+  }
+
+  .tl-item::before {
+    content: '';
+    position: absolute;
+    left: -24px;
+    top: 6px;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--bg);
+  }
+
+  .tl-head {
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--primary);
+    margin-bottom: 4px;
+  }
+
+  .tl-body {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+
+  th {
+    background: var(--primary);
+    color: rgba(255,255,255,0.9);
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 500;
+    font-size: 12px;
+  }
+
+  td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) td { background: #faf9f6; }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 500;
+    margin-right: 4px;
+  }
+
+  .badge-gold { background: #fdf0d5; color: #8a6200; }
+  .badge-blue { background: #dbeafe; color: #1e4b8f; }
+  .badge-green { background: #dcfce7; color: #166534; }
+  .badge-red { background: #fee2e2; color: #991b1b; }
+  .badge-gray { background: #f1f5f9; color: #475569; }
+
+  .warn-box {
+    background: #fffbeb;
+    border: 1px solid #f59e0b;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+
+  .warn-box .warn-title {
+    font-weight: 700;
+    color: #92400e;
+    margin-bottom: 6px;
+  }
+
+  .success-box {
+    background: #f0fdf4;
+    border: 1px solid #22c55e;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+
+  .danger-box {
+    background: #fef2f2;
+    border: 1px solid #ef4444;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+
+  .danger-box .danger-title { font-weight: 700; color: #991b1b; margin-bottom: 6px; }
+
+  ul { padding-left: 18px; margin-bottom: 10px; }
+  ul li { margin-bottom: 4px; font-size: 13px; }
+
+  .kpi-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+  }
+
+  .kpi-row:last-child { border-bottom: none; }
+
+  .kpi-label { flex: 1; color: var(--muted); }
+  .kpi-val { font-weight: 700; color: var(--primary); min-width: 80px; text-align: right; }
+  .kpi-bar { flex: 2; height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
+  .kpi-bar-fill { height: 100%; background: var(--accent); border-radius: 3px; }
+
+  .week-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .week-day {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 10px;
+    text-align: center;
+  }
+
+  .week-day .day-name {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .week-day .day-focus {
+    font-size: 11px;
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+
+  .week-day ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+  }
+
+  .week-day ul li {
+    font-size: 10px;
+    color: var(--muted);
+    padding: 2px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .week-day ul li:last-child { border-bottom: none; }
+
+  .week-day.highlight { border-color: var(--accent); }
+  .week-day.rest { background: #f9f8f5; }
+
+  .ai-stage {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+    align-items: flex-start;
+  }
+
+  .ai-stage-num {
+    min-width: 32px;
+    height: 32px;
+    background: var(--primary);
+    color: var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+
+  .growth-ladder {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .ladder-step {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+
+  .ladder-num {
+    min-width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+
+  .compare-table th:first-child { width: 30%; }
+  .compare-table .chatgpt-col { background: #f8faff; }
+  .compare-table .ours-col { background: #fffdf5; }
+  .compare-table td { padding: 8px 12px; border: 1px solid var(--border); vertical-align: top; }
+  .compare-table th { padding: 10px 12px; text-align: center; }
+
+  .critical {
+    color: var(--danger);
+    font-weight: 700;
+  }
+
+  .tab-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 24px;
+    padding: 12px 16px;
+    background: var(--card);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+
+  .checklist-item {
+    display: flex;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    align-items: flex-start;
+  }
+
+  .checklist-item:last-child { border-bottom: none; }
+
+  .check-icon {
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .check-must { background: #fee2e2; color: #991b1b; }
+  .check-should { background: #fef9c3; color: #854d0e; }
+  .check-nice { background: #dcfce7; color: #166534; }
+
+  .quarter-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+
+  .quarter-head {
+    padding: 14px 20px;
+    background: var(--primary);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .quarter-head .q-title { font-size: 15px; font-weight: 700; }
+  .quarter-head .q-theme { font-size: 12px; color: var(--accent); }
+
+  .quarter-body { padding: 20px; }
+
+  .quarter-cols {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+
+  .q-col {
+    padding: 12px 14px;
+    border-right: 1px solid var(--border);
+  }
+
+  .q-col:last-child { border-right: none; }
+
+  .q-col-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+
+  .q-col ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .q-col ul li {
+    font-size: 12px;
+    color: var(--text);
+    padding: 4px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .q-col ul li:last-child { border-bottom: none; }
+
+  .month-row {
+    display: grid;
+    grid-template-columns: 80px 1fr 1fr 1fr 1fr 1fr;
+    gap: 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+  }
+
+  .month-row:first-child {
+    background: var(--primary);
+    color: white;
+    font-weight: 700;
+    font-size: 11px;
+  }
+
+  .month-cell {
+    padding: 10px 12px;
+    border-right: 1px solid var(--border);
+  }
+
+  .month-cell:last-child { border-right: none; }
+
+  .month-row:last-child { border-bottom: none; }
+
+  .book-item {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: flex-start;
+  }
+
+  .book-item:last-child { border-bottom: none; }
+
+  .book-cat {
+    min-width: 60px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .risk-row {
+    display: grid;
+    grid-template-columns: 1fr 80px 80px 1fr;
+    gap: 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+  }
+
+  .risk-row:first-child {
+    background: #f8f7f4;
+    font-weight: 700;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  .risk-cell {
+    padding: 10px 12px;
+    border-right: 1px solid var(--border);
+  }
+
+  .risk-cell:last-child { border-right: none; }
+
+  .prob-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+  }
+
+  .prob-high { background: #fee2e2; color: #991b1b; }
+  .prob-mid { background: #fef9c3; color: #854d0e; }
+  .prob-low { background: #dcfce7; color: #166534; }
+
+  .footer-note {
+    margin-top: 40px;
+    padding: 20px;
+    background: var(--primary);
+    color: rgba(255,255,255,0.6);
+    border-radius: 10px;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .footer-note strong { color: var(--accent); }
+
+  @media (max-width: 700px) {
+    .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+    .cover-stats { grid-template-columns: repeat(2, 1fr); }
+    .cover h1 { font-size: 26px; }
+    .week-grid { grid-template-columns: repeat(4, 1fr); }
+    .quarter-cols { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="cover-tag">LANDPLUS STRATEGIC MASTER PLAN · 2025–2028</div>
+  <h1>从生存到10亿<span>・</span>三年经营战略</h1>
+  <p class="cover-sub">日本土木设计 × AI生产力 × 中日双体系 · 90%可达成版本</p>
+  <div class="cover-stats">
+    <div class="cover-stat">
+      <div class="num">1.5億</div>
+      <div class="label">第1年目标売上</div>
+    </div>
+    <div class="cover-stat">
+      <div class="num">4億</div>
+      <div class="label">第2年目标売上</div>
+    </div>
+    <div class="cover-stat">
+      <div class="num">10億+</div>
+      <div class="label">第5年射程目标</div>
+    </div>
+    <div class="cover-stat">
+      <div class="num">5</div>
+      <div class="label">固定元請数量目标</div>
+    </div>
+  </div>
+</div>
+
+<nav>
+  <button class="active" onclick="show('strategy')">① 战略修正</button>
+  <button onclick="show('roadmap')">② 三年路线图</button>
+  <button onclick="show('quarter')">③ 季度计划</button>
+  <button onclick="show('monthly')">④ 月/周计划</button>
+  <button onclick="show('sales')">⑤ 营业计划</button>
+  <button onclick="show('ai')">⑥ AI落地</button>
+  <button onclick="show('staff')">⑦ 员工培养</button>
+  <button onclick="show('president')">⑧ 社长成长</button>
+  <button onclick="show('finance')">⑨ 财务规划</button>
+  <button onclick="show('risk')">⑩ 风险管理</button>
+</nav>
+
+<div class="container">
+
+<!-- ① 战略修正 -->
+<section id="strategy" class="active">
+  <h2>① ChatGPT方案诊断与战略修正</h2>
+  <p class="section-intro">ChatGPT的方案框架方向正确，但存在若干致命缺陷。以下是对比分析与修正建议。</p>
+
+  <div class="danger-box">
+    <div class="danger-title">⚠ ChatGPT方案的3个致命缺陷</div>
+    <ul>
+      <li><strong>缺陷①：数字太理想化。</strong>现在→12个月内从0到2亿，几乎不可能。现实是：固定元请需要6~9个月建立信任。</li>
+      <li><strong>缺陷②：缺乏现金流保护。</strong>日本设计业回款周期60~90天，如果売上增长但现金流断裂，公司会死在增长路上。</li>
+      <li><strong>缺陷③：没有具体的营业打法。</strong>"拜访10社"这种说法毫无意义。关键是：找哪类公司、谁见、说什么、用什么资料。</li>
+    </ul>
+  </div>
+
+  <h3>修正后的核心战略定位</h3>
+  <div class="card card-accent">
+    <h4>公司的唯一定位（不可模糊）</h4>
+    <p style="font-size:15px; font-weight:700; color:var(--primary); margin-bottom:12px;">
+      「日本で最も信頼できる地下構造物・耐震解析の外注パートナー」
+    </p>
+    <p style="font-size:13px; color:var(--muted);">
+      不是"什么都能做的设计会社"，而是：<strong>地下结构物（净水场/配水池/沉淀池）+ L1/L2耐震解析</strong>这条极窄赛道的专家。<br>
+      这条赛道的门槛是：技术难度高、人才少、单价高、可标准化、全国可做、AI切入容易。
+    </p>
+  </div>
+
+  <h3>ChatGPT vs 修正版 · 关键差异对比</h3>
+  <table class="compare-table">
+    <thead>
+      <tr>
+        <th>维度</th>
+        <th class="chatgpt-col">ChatGPT方案</th>
+        <th class="ours-col">修正版（90%可达成）</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>第1年目标</strong></td>
+        <td class="chatgpt-col">2亿円</td>
+        <td class="ours-col"><strong>1.2~1.5亿円</strong>（含现金流保护）</td>
+      </tr>
+      <tr>
+        <td><strong>营业策略</strong></td>
+        <td class="chatgpt-col">"拜访10社"</td>
+        <td class="ours-col"><strong>精准名单制营业</strong>：中型设計会社50社名单，分ABCD级管理</td>
+      </tr>
+      <tr>
+        <td><strong>现金流</strong></td>
+        <td class="chatgpt-col">无提及</td>
+        <td class="ours-col"><strong>必须保持6个月运营现金储备</strong>，设定预警线</td>
+      </tr>
+      <tr>
+        <td><strong>AI落地</strong></td>
+        <td class="chatgpt-col">列了清单，无优先级</td>
+        <td class="ours-col"><strong>3个优先AI（ROI最高）→ 再扩展</strong></td>
+      </tr>
+      <tr>
+        <td><strong>员工培养</strong></td>
+        <td class="chatgpt-col">5阶段路线，无时间节点</td>
+        <td class="ours-col"><strong>每阶段有测试标准 + 具体时长</strong></td>
+      </tr>
+      <tr>
+        <td><strong>社长角色</strong></td>
+        <td class="chatgpt-col">"从作业员升级"（方向正确，无路径）</td>
+        <td class="ours-col"><strong>明确每季度脱离比例 + 具体交接清单</strong></td>
+      </tr>
+      <tr>
+        <td><strong>风险管理</strong></td>
+        <td class="chatgpt-col">无</td>
+        <td class="ours-col"><strong>完整的风险识别 + 应对方案</strong></td>
+      </tr>
+      <tr>
+        <td><strong>元请化路径</strong></td>
+        <td class="chatgpt-col">第4季度开始（太快）</td>
+        <td class="ours-col"><strong>品牌建立12~18个月后才可能元请</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>现在最需要解决的5件事（排序）</h3>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-head">① 固定3家核心元请（1~3个月内完成）</div>
+      <div class="tl-body">没有稳定上家，一切增长都是沙滩建筑。先保命，再进攻。目标：3家固定元请，合计月売上800万以上。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">② 生产体系文档化（1~4个月）</div>
+      <div class="tl-body">所有工作流程必须写成"无社长也能运行"的手册。这是扩大规模的前提。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">③ 建立3个ROI最高的AI工具（2~6个月）</div>
+      <div class="tl-body">见積AI、照査Excel自动化、报告书生成。这3个立刻提高利润率10~20%。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">④ 培养第一个"副社长级"人才（3~9个月）</div>
+      <div class="tl-body">你现在最大风险：如果你不在，公司会停止。必须培养一个能管理生产的副手。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">⑤ 建立现金储备缓冲（持续）</div>
+      <div class="tl-body">日本回款慢，増收不等于増益。始终保持6个月以上的运营资金储备。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ② 三年路线图 -->
+<section id="roadmap">
+  <h2>② 三年增长路线图</h2>
+  <p class="section-intro">以下为修正后的三阶段路线。每阶段都有明确的"入场条件"和"出场条件"。</p>
+
+  <div class="phase-bar">
+    <div class="phase-seg" style="flex:1.5; background:#1a2744;">
+      <span class="p-name">PHASE 1 · 生存期</span>
+      <span class="p-num">1.5億</span>
+      <span class="p-name">0~12个月</span>
+    </div>
+    <div class="phase-seg" style="flex:2; background:#2563a8;">
+      <span class="p-name">PHASE 2 · 成长期</span>
+      <span class="p-num">4億</span>
+      <span class="p-name">12~24个月</span>
+    </div>
+    <div class="phase-seg" style="flex:2; background:#c8a85a; color:#1a1a1a;">
+      <span class="p-name">PHASE 3 · 品牌期</span>
+      <span class="p-num">7~10億</span>
+      <span class="p-name">24~36个月</span>
+    </div>
+    <div class="phase-seg" style="flex:1; background:#888; font-size:10px;">
+      <span class="p-name">射程</span>
+      <span class="p-num" style="font-size:14px;">10億+</span>
+      <span class="p-name">36~60月</span>
+    </div>
+  </div>
+
+  <div class="grid-3">
+    <div class="card card-info">
+      <h4>PHASE 1 · 生存期（0~12月）</h4>
+      <h3 style="margin-top:8px;">目标：1.5億円</h3>
+      <p style="font-size:12px; color:var(--muted); margin-bottom:12px;">月均1,250万売上</p>
+      <div style="font-size:13px;">
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>固定元请3~5家，月売上800万以上</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>完成全工程流程标准化手册</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>AI三件套落地（見積/照査/報告）</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>社长脱离作业50%，有中层承接</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-should">应</div>
+          <div>完成技术资料库第一版</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-should">应</div>
+          <div>网站完成技术品牌化改造</div>
+        </div>
+      </div>
+      <div style="margin-top:12px; padding:10px; background:#f0f7ff; border-radius:6px; font-size:12px;">
+        <strong>出场条件：</strong>月売上1,200万稳定3个月、有1名可独立运营的管理人才
+      </div>
+    </div>
+
+    <div class="card" style="border-color:var(--accent2);">
+      <h4>PHASE 2 · 成长期（12~24月）</h4>
+      <h3 style="margin-top:8px;">目标：4億円</h3>
+      <p style="font-size:12px; color:var(--muted); margin-bottom:12px;">月均3,300万売上</p>
+      <div style="font-size:13px;">
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>固定元请扩至8~10家</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>中国团队扩至15~20人</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>AI生产占比达到40%以上</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>有2~3名小组长，管理独立</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-should">应</div>
+          <div>开始全国営業（关西/中部）</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-should">应</div>
+          <div>技术文章/YouTubeで品牌露出</div>
+        </div>
+      </div>
+      <div style="margin-top:12px; padding:10px; background:#fffbf0; border-radius:6px; font-size:12px;">
+        <strong>出场条件：</strong>月売上3,000万稳定、有独立日本人管理层1名
+      </div>
+    </div>
+
+    <div class="card" style="border-color:var(--accent);">
+      <h4>PHASE 3 · 品牌期（24~36月）</h4>
+      <h3 style="margin-top:8px;">目标：7~10億円</h3>
+      <p style="font-size:12px; color:var(--muted); margin-bottom:12px;">月均6,000~8,000万売上</p>
+      <div style="font-size:13px;">
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>开始直接接元请（官公庁/建设会社）</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>自社AI平台初版完成</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-must">必</div>
+          <div>日本人核心管理层就位</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-should">应</div>
+          <div>考虑SaaS化/外販AI工具</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-should">应</div>
+          <div>品牌讲演/学会登壇</div>
+        </div>
+        <div class="checklist-item">
+          <div class="check-icon check-nice">可</div>
+          <div>海外展開（台湾/东南亚）</div>
+        </div>
+      </div>
+      <div style="margin-top:12px; padding:10px; background:#f0fdf4; border-radius:6px; font-size:12px;">
+        <strong>出场条件：</strong>可以实现"社长一个月不在，公司照常运营"
+      </div>
+    </div>
+  </div>
+
+  <h3>年度财务目标（修正版）</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>年度</th>
+        <th>売上目标</th>
+        <th>粗利率目标</th>
+        <th>粗利額</th>
+        <th>固定費</th>
+        <th>营業利益</th>
+        <th>核心里程碑</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Year 0（现状）</strong></td>
+        <td>5,000~8,000万</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>—</td>
+        <td>基准线</td>
+      </tr>
+      <tr>
+        <td><strong>Year 1</strong></td>
+        <td><span class="badge badge-blue">1.5億</span></td>
+        <td>45%</td>
+        <td>6,750万</td>
+        <td>4,500万</td>
+        <td>2,250万</td>
+        <td>3固定元请 + AI三件套</td>
+      </tr>
+      <tr>
+        <td><strong>Year 2</strong></td>
+        <td><span class="badge badge-blue">4億</span></td>
+        <td>40%</td>
+        <td>1.6億</td>
+        <td>1.1億</td>
+        <td>5,000万</td>
+        <td>10元请 + 全国営業</td>
+      </tr>
+      <tr>
+        <td><strong>Year 3</strong></td>
+        <td><span class="badge badge-gold">7~8億</span></td>
+        <td>38%</td>
+        <td>2.6~3億</td>
+        <td>1.8億</td>
+        <td>8,000万~1.2億</td>
+        <td>元请化开始 + AI平台</td>
+      </tr>
+      <tr>
+        <td><strong>Year 4~5</strong></td>
+        <td><span class="badge badge-gold">10億+</span></td>
+        <td>35~40%</td>
+        <td>3.5~4億</td>
+        <td>2~2.5億</td>
+        <td>1~1.5億</td>
+        <td>品牌/SaaS/自立组织</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ③ 季度计划 -->
+<section id="quarter">
+  <h2>③ 年度季度详细计划（Year 1）</h2>
+  <p class="section-intro">Year 1是生死之年。每个季度有且仅有一个核心主题，其他事情服从于这个主题。</p>
+
+  <div class="quarter-card">
+    <div class="quarter-head">
+      <div>
+        <div class="q-title">Q1（第1~3个月）</div>
+        <div class="q-theme">🏗 核心主题：建立骨架 · 能活下去</div>
+      </div>
+      <div style="font-size:13px; color:rgba(255,255,255,0.7);">月目标売上：700~900万</div>
+    </div>
+    <div class="quarter-body">
+      <div class="quarter-cols">
+        <div class="q-col">
+          <div class="q-col-title">营业</div>
+          <ul>
+            <li>建立50社目标名单（中型設計会社）</li>
+            <li>A级（最优先）锁定10社</li>
+            <li>每周拜访2~3社</li>
+            <li>发送技术案例PPT</li>
+            <li>目标：签下2家固定元请</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">生产</div>
+          <ul>
+            <li>完成全工程标准化流程文档</li>
+            <li>建立5个检查节点制度</li>
+            <li>建立错误数据库（初版）</li>
+            <li>统一文件命名/归档规则</li>
+            <li>制作新人入职手册V1</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">AI</div>
+          <ul>
+            <li>【优先①】見積AI工具上线</li>
+            <li>Excel照査自动化第一版</li>
+            <li>建立技术资料库基础</li>
+            <li>整理过去所有案例数据</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">组织/社长</div>
+          <ul>
+            <li>确定"副社长候选"1名</li>
+            <li>开始交接20%的作业</li>
+            <li>每周复盘会制度建立</li>
+            <li>完善工资/KPI体系</li>
+          </ul>
+        </div>
+      </div>
+      <div style="padding:12px 14px; background:#fef2f2; border-top:1px solid var(--border); font-size:12px;">
+        <strong style="color:#991b1b;">Q1危险点：</strong>客户拓展和生产标准化同时推进，精力容易分散。解法：前6周以营业为主，后6周以系统化为主。
+      </div>
+    </div>
+  </div>
+
+  <div class="quarter-card">
+    <div class="quarter-head">
+      <div>
+        <div class="q-title">Q2（第4~6个月）</div>
+        <div class="q-theme">⚡ 核心主题：生产力爆发 · AI开始赚钱</div>
+      </div>
+      <div style="font-size:13px; color:rgba(255,255,255,0.7);">月目标売上：1,000~1,200万</div>
+    </div>
+    <div class="quarter-body">
+      <div class="quarter-cols">
+        <div class="q-col">
+          <div class="q-col-title">营业</div>
+          <ul>
+            <li>固定元请达到3~4家</li>
+            <li>维护A级客户，深挖需求</li>
+            <li>开始B级客户转化</li>
+            <li>参加1次业界展会/セミナー</li>
+            <li>收集客户反馈并优化服务</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">生产</div>
+          <ul>
+            <li>人均产值目标提升20%</li>
+            <li>AI照査系统全面使用</li>
+            <li>报告书生成工具上线</li>
+            <li>双检查体系全面落地</li>
+            <li>建立QC评分制度</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">AI</div>
+          <ul>
+            <li>【优先②】照査AI深化</li>
+            <li>【优先③】报告书自动生成</li>
+            <li>CAD部分自动化启动</li>
+            <li>建立AI工具使用培训</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">组织/社长</div>
+          <ul>
+            <li>副手承接30%作业</li>
+            <li>培养第一个小组长</li>
+            <li>建立每月P/L复盘机制</li>
+            <li>社长时间：70%经营・30%作业</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quarter-card">
+    <div class="quarter-head">
+      <div>
+        <div class="q-title">Q3（第7~9个月）</div>
+        <div class="q-theme">🌐 核心主题：品牌化 · 行业知道LANDPLUS</div>
+      </div>
+      <div style="font-size:13px; color:rgba(255,255,255,0.7);">月目标売上：1,200~1,500万</div>
+    </div>
+    <div class="quarter-body">
+      <div class="quarter-cols">
+        <div class="q-col">
+          <div class="q-col-title">品牌</div>
+          <ul>
+            <li>网站全面重构（技术型）</li>
+            <li>开始月1篇技术文章</li>
+            <li>制作5个技术案例PPT</li>
+            <li>YouTube第一个技术视频</li>
+            <li>LinkedIn/note开始活动</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">营业</div>
+          <ul>
+            <li>固定元请达到5家</li>
+            <li>关西/中部开始营业探索</li>
+            <li>建立"推荐客户"机制</li>
+            <li>开始接触大型建设会社</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">AI/生产</div>
+          <ul>
+            <li>AI生产占比达25%</li>
+            <li>CAD自动化初版完成</li>
+            <li>建立AI工具内部文档</li>
+            <li>开始评估外販可能性</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">组织/社长</div>
+          <ul>
+            <li>小组长独立管理1组</li>
+            <li>社长作业减至20%</li>
+            <li>招募日本人联络窗口</li>
+            <li>社长专注营业和战略</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quarter-card">
+    <div class="quarter-head">
+      <div>
+        <div class="q-title">Q4（第10~12个月）</div>
+        <div class="q-theme">🏆 核心主题：稳定 + 为Year 2蓄力</div>
+      </div>
+      <div style="font-size:13px; color:rgba(255,255,255,0.7);">月目标売上：1,500万以上（稳定）</div>
+    </div>
+    <div class="quarter-body">
+      <div class="quarter-cols">
+        <div class="q-col">
+          <div class="q-col-title">总结</div>
+          <ul>
+            <li>完成全年复盘</li>
+            <li>制定Year 2详细计划</li>
+            <li>确认元请化时机</li>
+            <li>技术能力评估</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">营业</div>
+          <ul>
+            <li>固定元请5~7家</li>
+            <li>月売上稳定1,500万+</li>
+            <li>大型建设会社关系建立</li>
+            <li>官公庁情报收集开始</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">AI/生产</div>
+          <ul>
+            <li>AI生产占比达35%</li>
+            <li>完成AI工具第一版整合</li>
+            <li>开始规划AI平台V2</li>
+          </ul>
+        </div>
+        <div class="q-col">
+          <div class="q-col-title">组织/社长</div>
+          <ul>
+            <li>组织可以无社长运营3天</li>
+            <li>招募Year 2关键人才</li>
+            <li>建立股权激励初步方案</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ④ 月/周计划 -->
+<section id="monthly">
+  <h2>④ 月度与周度行动计划</h2>
+  <p class="section-intro">每月固定动作 + 社长每周时间分配。这是保证战略不漂移的最小粒度管理工具。</p>
+
+  <h3>每月必做清单（固定动作）</h3>
+  <div class="grid-2">
+    <div class="card">
+      <h4>营业轴</h4>
+      <div class="checklist-item">
+        <div class="check-icon check-must">必</div>
+        <div><strong>拜访4~6家目标元请</strong>（带案例资料）</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-must">必</div>
+        <div><strong>维护现有元请</strong>：每家至少1次电话/邮件确认满意度</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>发送技术News Letter（1封）</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>更新客户管理表格（ABCD级评估）</div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>AI/生产轴</h4>
+      <div class="checklist-item">
+        <div class="check-icon check-must">必</div>
+        <div><strong>完成1个AI工具迭代/新功能</strong></div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-must">必</div>
+        <div><strong>复盘1个错误案例</strong>并写入数据库</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>检查QC评分趋势（质量是否在改善）</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>技术资料库新增2~3个案例</div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>品牌轴</h4>
+      <div class="checklist-item">
+        <div class="check-icon check-must">必</div>
+        <div><strong>发布1篇技术文章</strong>（note/公司网站）</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>制作/更新1个技术案例PPT</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>LinkedIn发帖：1~2次行业动态分享</div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>财务/组织轴</h4>
+      <div class="checklist-item">
+        <div class="check-icon check-must">必</div>
+        <div><strong>月末P/L确认</strong>：売上/粗利/现金流三项</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-must">必</div>
+        <div><strong>全体复盘会</strong>：问题/成果/下月重点</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>员工培养进度确认（每人1对1）</div>
+      </div>
+      <div class="checklist-item">
+        <div class="check-icon check-should">应</div>
+        <div>检查现金储备是否≥6个月运营费</div>
+      </div>
+    </div>
+  </div>
+
+  <h3>社长每周时间分配（模板）</h3>
+  <div class="week-grid">
+    <div class="week-day highlight">
+      <div class="day-name">月曜日</div>
+      <div class="day-focus">経営・営業</div>
+      <ul>
+        <li>上周复盘15分</li>
+        <li>本周OKR确认</li>
+        <li>客户邮件/联络</li>
+        <li>营业拜访1社</li>
+        <li>财务确认</li>
+      </ul>
+    </div>
+    <div class="week-day">
+      <div class="day-name">火曜日</div>
+      <div class="day-focus">技术・AI開発</div>
+      <ul>
+        <li>AI工具开发/迭代</li>
+        <li>技术审查（困难案件）</li>
+        <li>工具文档更新</li>
+        <li>Python/自动化学习</li>
+      </ul>
+    </div>
+    <div class="week-day">
+      <div class="day-name">水曜日</div>
+      <div class="day-focus">客户・培养</div>
+      <ul>
+        <li>客户对接/打电话</li>
+        <li>员工1对1辅导</li>
+        <li>错误案例复盘</li>
+        <li>营业拜访1社</li>
+      </ul>
+    </div>
+    <div class="week-day">
+      <div class="day-name">木曜日</div>
+      <div class="day-focus">系统化・流程</div>
+      <ul>
+        <li>手册更新</li>
+        <li>检查体系优化</li>
+        <li>QC数据分析</li>
+        <li>内部会议主持</li>
+      </ul>
+    </div>
+    <div class="week-day highlight">
+      <div class="day-name">金曜日</div>
+      <div class="day-focus">営業・戦略</div>
+      <ul>
+        <li>报价制作・确认</li>
+        <li>新客户调研</li>
+        <li>下周营业计划</li>
+        <li>战略思考1小时</li>
+      </ul>
+    </div>
+    <div class="week-day">
+      <div class="day-name">土曜日</div>
+      <div class="day-focus">学習・研究</div>
+      <ul>
+        <li>经营书籍阅读</li>
+        <li>行业动态研究</li>
+        <li>国交省/官公庁情报</li>
+        <li>竞争对手分析</li>
+      </ul>
+    </div>
+    <div class="week-day rest">
+      <div class="day-name">日曜日</div>
+      <div class="day-focus">休息・思考</div>
+      <ul>
+        <li>完全休息</li>
+        <li>（可选）战略日记</li>
+        <li>家庭时间</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="warn-box">
+    <div class="warn-title">⚠ 社长时间管理的最大陷阱</div>
+    <p>如果你发现自己一周内"技术作业"占比超过30%，说明组织交接失败，必须立刻检查原因。社长的时间=公司的战略资产，不能被日常作业消耗。</p>
+  </div>
+
+  <h3>每日固定习惯（30分钟投入，终身复利）</h3>
+  <table>
+    <thead><tr><th>时间</th><th>习惯</th><th>内容</th><th>为什么</th></tr></thead>
+    <tbody>
+      <tr><td>朝（30分）</td><td>行业情报 + 日記</td><td>国交省/建设业新闻 + 1句战略笔记</td><td>保持行业嗅觉</td></tr>
+      <tr><td>昼（20分）</td><td>AI工具思考</td><td>今天哪个工作可以自动化？</td><td>持续改善意识</td></tr>
+      <tr><td>夕（30分）</td><td>经营书籍</td><td>稻盛/德鲁克/行业论文</td><td>经营能力复利</td></tr>
+      <tr><td>夜（10分）</td><td>今日复盘</td><td>3件成功/1件改善点</td><td>学习速度加倍</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ⑤ 营业计划 -->
+<section id="sales">
+  <h2>⑤ 营业计划（具体打法）</h2>
+  <p class="section-intro">这是ChatGPT方案最弱的部分。"拜访10社"毫无意义。以下是可执行的精准营业体系。</p>
+
+  <h3>目标客户精准定位</h3>
+  <div class="grid-2">
+    <div class="card card-success">
+      <h4>✅ 最优先目标（A级）</h4>
+      <ul>
+        <li><strong>中型設計会社（従業員30~100人）</strong>：受注过多、人手不足、动的解析能力弱</li>
+        <li><strong>水道専門コンサル</strong>：浄水場・配水池が主業、AI未導入</li>
+        <li><strong>地方建設コンサル</strong>：首都圏案件持ち込みが多く、処理能力が不足</li>
+        <li><strong>大手の下請け専門会社</strong>：品質要求高いが人材難</li>
+      </ul>
+    </div>
+    <div class="card card-danger">
+      <h4>❌ 现阶段避免（浪费时间）</h4>
+      <ul>
+        <li>大手総合コンサル（審查严格，关系建立需2年+）</li>
+        <li>官公庁直接営業（需要実績和信用，第3年以后）</li>
+        <li>住宅・建築系会社（非专业领域，单价低）</li>
+        <li>何でも屋的な仕事（利润低，分散精力）</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>客户管理ABCD分级体系</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>等级</th><th>定义</th><th>目标数量</th><th>管理频率</th><th>行动</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="badge badge-gold">A级</span></td>
+        <td>月売上300万以上見込み，长期关系确定</td>
+        <td>3~5社</td>
+        <td>每月1次面談</td>
+        <td>深挖需求，提供增值服务，不让竞争对手进入</td>
+      </tr>
+      <tr>
+        <td><span class="badge badge-blue">B级</span></td>
+        <td>月売上100~300万見込み，有稳定合作</td>
+        <td>5~10社</td>
+        <td>每月1~2次联络</td>
+        <td>维护关系，寻找升级A级机会</td>
+      </tr>
+      <tr>
+        <td><span class="badge badge-gray">C级</span></td>
+        <td>偶发合作，有潜力</td>
+        <td>10~20社</td>
+        <td>每季度1次</td>
+        <td>发送技术资料，保持存在感</td>
+      </tr>
+      <tr>
+        <td><span class="badge badge-gray">D级</span></td>
+        <td>初次接触，评估中</td>
+        <td>20~50社</td>
+        <td>初次拜访</td>
+        <td>判断是否有潜力升级，否则放弃</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>初次拜访的具体做法（重要）</h3>
+  <div class="card card-accent">
+    <h4>拜访准备清单</h4>
+    <div class="grid-2">
+      <div>
+        <p style="font-size:13px; font-weight:700; margin-bottom:8px;">带去的资料（必须）：</p>
+        <ul>
+          <li>会社案内（高品质印刷，非复印品）</li>
+          <li>技术実績PPT（地下構造物・耐震特化）</li>
+          <li>AI生産能力の説明資料（差別化ポイント）</li>
+          <li>单价体系（模糊版，谈判用）</li>
+          <li>名刺（日中两面）</li>
+        </ul>
+      </div>
+      <div>
+        <p style="font-size:13px; font-weight:700; margin-bottom:8px;">见面必须问的5个问题：</p>
+        <ul>
+          <li>今一番困っている業務は何ですか？</li>
+          <li>动的解析はどうやって処理していますか？</li>
+          <li>外注のパートナーには何を求めますか？</li>
+          <li>今のパートナーに不満はありますか？</li>
+          <li>試しに1件だけお任せいただけますか？</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>营业流程（从初接触到固定合作）</h3>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-head">Step 1 · 情报收集（拜访前）</div>
+      <div class="tl-body">研究对方公司：主要业务、规模、过去实績、社長/担当者名前。准备定制化资料（非通用版）。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">Step 2 · 初次拜访（第1周）</div>
+      <div class="tl-body">目的：了解需求，展示差别化能力。不要急着谈价格。留下技术资料。结束时提出"試しに1件"。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">Step 3 · 试用案件（第2~4周）</div>
+      <div class="tl-body">第一个案件必须超出预期。纳期守る＋品質高い＋沟通顺畅。这是拿到长期合同的最重要一步。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">Step 4 · 确认满意度（第5~6周）</div>
+      <div class="tl-body">主动拜访，问3件事：品質はどうでしたか？改善点は？次もお任せいただけますか？</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">Step 5 · 固定合作提案（第2~3个月）</div>
+      <div class="tl-body">提出"月次固定契約"方案：固定件数 → 優先対応 → 割引価格。让客户感受到长期合作的好处。</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-head">Step 6 · 关系深化（持续）</div>
+      <div class="tl-body">定期分享技術情報、業界動向。成为对方的"頼れる外注パートナー"而不只是服务商。</div>
+    </div>
+  </div>
+
+  <h3>营业KPI（月度追踪）</h3>
+  <table>
+    <thead><tr><th>KPI项目</th><th>Q1目标</th><th>Q2目标</th><th>Q3目标</th><th>Q4目标</th></tr></thead>
+    <tbody>
+      <tr><td>月営業拜访数</td><td>8~10社</td><td>6~8社</td><td>4~6社（深化为主）</td><td>4社（稳定）</td></tr>
+      <tr><td>新规提案数</td><td>5~8件</td><td>4~6件</td><td>3~5件</td><td>2~4件</td></tr>
+      <tr><td>受注転換率</td><td>20%目标</td><td>30%目标</td><td>35%目标</td><td>40%目标</td></tr>
+      <tr><td>固定元請数</td><td>2~3社</td><td>4~5社</td><td>5~6社</td><td>6~7社</td></tr>
+      <tr><td>客户満足度</td><td>建立测量机制</td><td>≥80%满意</td><td>≥85%満意</td><td>≥90%満意</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ⑥ AI落地 -->
+<section id="ai">
+  <h2>⑥ AI落地计划（分阶段执行）</h2>
+  <p class="section-intro">AI不是一次性投入，而是持续迭代的生产力基础设施。以ROI为优先序，逐步构建。</p>
+
+  <div class="warn-box">
+    <div class="warn-title">⚠ AI导入的最大误区</div>
+    <p>很多公司把AI当"炫酷工具"，导入后实际使用率不到20%。真正重要的是：<strong>流程再设计</strong>——先理清"人做的哪些步骤可以被AI替代"，再开发工具，否则就是自动化了垃圾流程。</p>
+  </div>
+
+  <h3>ROI优先序（Year 1必做的3个）</h3>
+
+  <div class="ai-stage">
+    <div class="ai-stage-num">1</div>
+    <div class="card" style="flex:1; margin-bottom:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <strong>見積AI（报价自动生成）</strong>
+        <span class="badge badge-gold">ROI最高</span>
+      </div>
+      <p style="font-size:13px; margin-bottom:8px;">输入：案件基本情報（構造物種類/断面数/解析種別）→ 自动输出：見積書草案</p>
+      <p style="font-size:12px; color:var(--muted);">效果：报价时间从2~3小时 → 20分钟。月节省40小时以上。准确性提升，不漏项。</p>
+      <div style="display:flex; gap:8px; margin-top:10px;">
+        <span class="badge badge-gray">Python/Excel</span>
+        <span class="badge badge-gray">GPT API</span>
+        <span class="badge badge-gray">开发时间：3~4周</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-stage">
+    <div class="ai-stage-num">2</div>
+    <div class="card" style="flex:1; margin-bottom:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <strong>照査自动化（Excel）</strong>
+        <span class="badge badge-blue">质量+效率</span>
+      </div>
+      <p style="font-size:13px; margin-bottom:8px;">自动对比計算値と基準値，红旗标注异常，生成照査レポート。</p>
+      <p style="font-size:12px; color:var(--muted);">效果：照查时间减少60%，错误漏检率降低80%，可让中级员工完成高级检查。</p>
+      <div style="display:flex; gap:8px; margin-top:10px;">
+        <span class="badge badge-gray">VBA/Python</span>
+        <span class="badge badge-gray">Excel</span>
+        <span class="badge badge-gray">开发时间：4~6周</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-stage">
+    <div class="ai-stage-num">3</div>
+    <div class="card" style="flex:1; margin-bottom:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <strong>報告書自動生成</strong>
+        <span class="badge badge-green">时间节省</span>
+      </div>
+      <p style="font-size:13px; margin-bottom:8px;">输入：計算結果データ → 自动填充报告书模板，生成图表，输出Word/PDF。</p>
+      <p style="font-size:12px; color:var(--muted);">效果：报告书制作时间从1天 → 2~3小时。可扩大接案量，不增加人手。</p>
+      <div style="display:flex; gap:8px; margin-top:10px;">
+        <span class="badge badge-gray">Python+Docx</span>
+        <span class="badge badge-gray">GPT API</span>
+        <span class="badge badge-gray">开发时间：4~6周</span>
+      </div>
+    </div>
+  </div>
+
+  <h3 style="margin-top:24px;">AI落地全路线图</h3>
+  <table>
+    <thead>
+      <tr><th>时间</th><th>工具</th><th>效果</th><th>技术</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Month 1~2</td><td>見積AI</td><td>报价效率+10倍</td><td>Excel+GPT</td></tr>
+      <tr><td>Month 3~4</td><td>Excel照査自动化</td><td>检查效率+3倍</td><td>VBA/Python</td></tr>
+      <tr><td>Month 4~5</td><td>报告书自动生成</td><td>报告时间-70%</td><td>Python+Docx</td></tr>
+      <tr><td>Month 5~6</td><td>断面力整理ツール</td><td>計算入力-50%</td><td>Python</td></tr>
+      <tr><td>Month 6~9</td><td>CAD部分自動化</td><td>配筋図効率+2倍</td><td>AutoLISP/Python</td></tr>
+      <tr><td>Month 9~12</td><td>AI照査アシスタント</td><td>AI半自动检查</td><td>GPT+カスタムDB</td></tr>
+      <tr><td>Year 2</td><td>統合AI生産プラットフォーム</td><td>生産効率全体+3倍</td><td>自社開発</td></tr>
+      <tr><td>Year 3</td><td>AIデザインアシスタント</td><td>条件入力→断面提案</td><td>機械学習</td></tr>
+    </tbody>
+  </table>
+
+  <div class="success-box">
+    <strong>AI导入的最终目标：</strong>不是"减少人"，而是"同样人数做3倍产值"。AI是杠杆，人是方向盘。
+  </div>
+</section>
+
+<!-- ⑦ 员工培养 -->
+<section id="staff">
+  <h2>⑦ 员工培养体系（工业化路线）</h2>
+  <p class="section-intro">不靠"感觉带徒弟"，而是像工厂一样培养人才。每个阶段有测试标准，通过才升级。</p>
+
+  <h3>技术成长路线（5阶段 + 测试标准）</h3>
+  <div class="growth-ladder">
+    <div class="ladder-step">
+      <div class="ladder-num" style="background:#e8f4fd; color:#1e4b8f;">1</div>
+      <div>
+        <strong>阶段1：基礎（0~3个月）</strong><br>
+        <span style="font-size:13px; color:var(--muted);">内容：CAD基本操作、荷重の読み方、曲げ/せん断の意味、単純梁計算、図面の見方</span><br>
+        <span style="font-size:12px;">✓ 通过测试：独立完成单一断面的荷重整理，误差≤5%</span>
+      </div>
+      <span class="badge badge-gray" style="flex-shrink:0;">3个月</span>
+    </div>
+    <div class="ladder-step">
+      <div class="ladder-num" style="background:#e8f4fd; color:#1e4b8f;">2</div>
+      <div>
+        <strong>阶段2：応用（3~6个月）</strong><br>
+        <span style="font-size:13px; color:var(--muted);">内容：照査の流れ、配筋基礎、Excel計算書作成、L1解析の基礎理解</span><br>
+        <span style="font-size:12px;">✓ 通过测试：独立完成标准照査报告，QC评分≥80分</span>
+      </div>
+      <span class="badge badge-blue" style="flex-shrink:0;">3个月</span>
+    </div>
+    <div class="ladder-step">
+      <div class="ladder-num" style="background:#dbeafe; color:#1e4b8f;">3</div>
+      <div>
+        <strong>阶段3：解析（6~12个月）</strong><br>
+        <span style="font-size:13px; color:var(--muted);">内容：FEMソフト入力、L1耐震解析、モデル作成、結果整理、報告書作成</span><br>
+        <span style="font-size:12px;">✓ 通过测试：独立完成L1案件（有监督），报告书品质通过客户验收</span>
+      </div>
+      <span class="badge badge-blue" style="flex-shrink:0;">6个月</span>
+    </div>
+    <div class="ladder-step">
+      <div class="ladder-num" style="background:#fef9c3; color:#854d0e;">4</div>
+      <div>
+        <strong>阶段4：高度解析（12~24个月）</strong><br>
+        <span style="font-size:13px; color:var(--muted);">内容：L2耐震解析、非線形解析、動的解析、複雑モデル、工学判断</span><br>
+        <span style="font-size:12px;">✓ 通过测试：独立完成L2案件，判断能力经社长认证</span>
+      </div>
+      <span class="badge badge-gold" style="flex-shrink:0;">12个月</span>
+    </div>
+    <div class="ladder-step">
+      <div class="ladder-num" style="background:#fef2f2; color:#991b1b;">5</div>
+      <div>
+        <strong>阶段5：管理层（24个月以上）</strong><br>
+        <span style="font-size:13px; color:var(--muted);">内容：チームマネジメント、客户対応、工程管理、技術判断、後輩育成</span><br>
+        <span style="font-size:12px;">✓ 通过测试：独立管理3~5人团队，3个月内无重大错误</span>
+      </div>
+      <span class="badge badge-red" style="flex-shrink:0;">持续</span>
+    </div>
+  </div>
+
+  <h3>错误数据库（最快成长工具）</h3>
+  <div class="card card-accent">
+    <p style="font-size:13px;">每次发生错误，必须录入数据库，包含：<strong>错误类型 / 发生原因 / 影响 / 检查方法 / 预防措施</strong>。</p>
+    <p style="font-size:13px;">新人入职后第一件事：读完过去所有错误案例。这比看正确案例快3倍。</p>
+    <div class="grid-2" style="margin-top:12px;">
+      <div>
+        <h4>错误分类体系</h4>
+        <ul style="font-size:12px;">
+          <li><span class="badge badge-red">A类</span> 计算错误（荷重/単位/公式）</li>
+          <li><span class="badge badge-gold">B类</span> 照査漏れ（见落とし）</li>
+          <li><span class="badge badge-blue">C类</span> 図面エラー（寸法/配筋）</li>
+          <li><span class="badge badge-gray">D类</span> 報告書ミス（誤字/表記）</li>
+          <li><span class="badge badge-gray">E类</span> 纳期管理失误</li>
+        </ul>
+      </div>
+      <div>
+        <h4>月度复盘制度</h4>
+        <ul style="font-size:12px;">
+          <li>每月最后一周：全体案例错误复盘</li>
+          <li>A/B类错误：必须追因到流程层面</li>
+          <li>重复出现同类错误：流程必须修改</li>
+          <li>0错误月：全体奖励</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h3>KPI与薪资体系</h3>
+  <table>
+    <thead><tr><th>等级</th><th>月薪（目安）</th><th>核心KPI</th><th>晋升条件</th></tr></thead>
+    <tbody>
+      <tr><td>阶段1（新人）</td><td>25~30万円</td><td>纳期达成率100%、基础技术测试</td><td>阶段1测试通过</td></tr>
+      <tr><td>阶段2（初级）</td><td>30~38万円</td><td>QC评分≥80、照查独立完成</td><td>阶段2测试通过</td></tr>
+      <tr><td>阶段3（中级）</td><td>38~50万円</td><td>L1独立完成、月产值300万以上</td><td>阶段3测试通过</td></tr>
+      <tr><td>阶段4（高级）</td><td>50~70万円</td><td>L2独立、月产值500万以上</td><td>社长技术认证</td></tr>
+      <tr><td>阶段5（管理）</td><td>70万円+</td><td>团队KPI达成、客户满意度</td><td>实绩+组织评估</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ⑧ 社长成长 -->
+<section id="president">
+  <h2>⑧ 社長成長路線（思想・経営・投資・驭人）</h2>
+  <p class="section-intro">公司的天花板，就是社长的天花板。社长的成长速度决定公司的增长速度。</p>
+
+  <h3>社长角色三阶段演变</h3>
+  <div class="grid-3" style="margin-bottom:24px;">
+    <div class="card" style="border-top:3px solid var(--accent2); text-align:center;">
+      <div style="font-size:28px; margin-bottom:8px;">🔧</div>
+      <h3>阶段1（现在）</h3>
+      <p style="font-size:13px; color:var(--muted);">超级技术者</p>
+      <p style="font-size:12px; margin-top:8px;">你是最强的技术员，公司靠你的专业能力运转。危险：公司=你，你不在=公司停。</p>
+    </div>
+    <div class="card" style="border-top:3px solid var(--accent); text-align:center;">
+      <div style="font-size:28px; margin-bottom:8px;">🎯</div>
+      <h3>阶段2（1~3年）</h3>
+      <p style="font-size:13px; color:var(--muted);">组织控制者</p>
+      <p style="font-size:12px; margin-top:8px;">你建立了系统和规则，人才在你的框架下运转。你的时间用于经营判断，而非具体作业。</p>
+    </div>
+    <div class="card" style="border-top:3px solid #2a9d5c; text-align:center;">
+      <div style="font-size:28px; margin-bottom:8px;">🌐</div>
+      <h3>阶段3（3年+）</h3>
+      <p style="font-size:13px; color:var(--muted);">行业资源整合者</p>
+      <p style="font-size:12px; margin-top:8px;">你整合行业资源（客户/政府/投资/人才），用資本和资源驱动增长，而非劳动力。</p>
+    </div>
+  </div>
+
+  <h3>必学课程体系（具体书目）</h3>
+  <div class="grid-2">
+    <div class="card">
+      <h4>经営思想（最优先）</h4>
+      <div class="book-item">
+        <span class="book-cat" style="background:#fdf0d5; color:#8a6200;">思想</span>
+        <div><strong>稲盛和夫「生き方」「アメーバ経営」</strong><br><span style="font-size:12px; color:var(--muted);">日本中小企業経営の精髓。利润哲学必读。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#fdf0d5; color:#8a6200;">思想</span>
+        <div><strong>ドラッカー「マネジメント」</strong><br><span style="font-size:12px; color:var(--muted);">组织管理圣经。什么是目标管理、人材育成。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#fdf0d5; color:#8a6200;">戦略</span>
+        <div><strong>「孫子兵法」（ビジネス解説版）</strong><br><span style="font-size:12px; color:var(--muted);">战略思考的根基。竞争分析必读。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#fdf0d5; color:#8a6200;">経営</span>
+        <div><strong>「ビジョナリー・カンパニー」</strong><br><span style="font-size:12px; color:var(--muted);">长期繁荣公司的共同特征分析。</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>财务・投资</h4>
+      <div class="book-item">
+        <span class="book-cat" style="background:#dcfce7; color:#166534;">財務</span>
+        <div><strong>「決算書がスラスラわかる財務3表一体理解法」</strong><br><span style="font-size:12px; color:var(--muted);">P/L・B/S・C/Fの連動理解。経営者必須。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#dcfce7; color:#166534;">投資</span>
+        <div><strong>「金持ち父さん貧乏父さん」</strong><br><span style="font-size:12px; color:var(--muted);">资产/负债思维，现金流思考方式。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#dcfce7; color:#166534;">税務</span>
+        <div><strong>税理士との定期面談</strong>（每季度）<br><span style="font-size:12px; color:var(--muted);">节税战略、法人活用、役員報酬設定。</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>驭人・组织</h4>
+      <div class="book-item">
+        <span class="book-cat" style="background:#dbeafe; color:#1e4b8f;">组织</span>
+        <div><strong>「1分間マネジャー」</strong><br><span style="font-size:12px; color:var(--muted);">目標設定・称赞・指摘的简单框架。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#dbeafe; color:#1e4b8f;">心理</span>
+        <div><strong>「動機付ける力」（ハーバード・ビジネスレビュー）</strong><br><span style="font-size:12px; color:var(--muted);">内在动机vs外在奖励，如何留住人才。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#dbeafe; color:#1e4b8f;">KPI</span>
+        <div><strong>「OKR」（クリスティーナ・ウォドキー）</strong><br><span style="font-size:12px; color:var(--muted);">Google/Intel的目標管理法。适合中小企业。</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>技术・行业</h4>
+      <div class="book-item">
+        <span class="book-cat" style="background:#f3e8ff; color:#6b21a8;">技術</span>
+        <div><strong>地震工学・構造力学の定期研修</strong><br><span style="font-size:12px; color:var(--muted);">行业专家地位需要持续更新知识。学会参加。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#f3e8ff; color:#6b21a8;">AI</span>
+        <div><strong>Python・機械学習（Udemy/独学）</strong><br><span style="font-size:12px; color:var(--muted);">每周4~6小时，1年内达到实用水准。</span></div>
+      </div>
+      <div class="book-item">
+        <span class="book-cat" style="background:#f3e8ff; color:#6b21a8;">業界</span>
+        <div><strong>国交省白書・水道統計の定期閲覧</strong><br><span style="font-size:12px; color:var(--muted);">了解行业未来方向，比竞争对手早预判。</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h3>社长时间投入路线（每周）</h3>
+  <table>
+    <thead><tr><th>活动</th><th>现状</th><th>6个月后</th><th>12个月后</th><th>24个月后</th></tr></thead>
+    <tbody>
+      <tr><td>具体技术作业</td><td>60%</td><td>35%</td><td>15%</td><td>5%</td></tr>
+      <tr><td>营业/客户维护</td><td>15%</td><td>25%</td><td>30%</td><td>30%</td></tr>
+      <tr><td>组织管理/培养</td><td>10%</td><td>20%</td><td>25%</td><td>25%</td></tr>
+      <tr><td>AI/系统开发</td><td>10%</td><td>10%</td><td>15%</td><td>15%</td></tr>
+      <tr><td>战略/学习/品牌</td><td>5%</td><td>10%</td><td>15%</td><td>25%</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ⑨ 财务规划 -->
+<section id="finance">
+  <h2>⑨ 財務規划（现金流保护优先）</h2>
+  <p class="section-intro">日本回款周期60~90天。增长但现金流断裂=公司死亡。财务纪律比任何战略都重要。</p>
+
+  <div class="grid-4">
+    <div class="metric">
+      <div class="num">6<span class="unit">ヶ月</span></div>
+      <div class="label">最低现金储备</div>
+    </div>
+    <div class="metric">
+      <div class="num">45<span class="unit">%</span></div>
+      <div class="label">目标粗利率</div>
+    </div>
+    <div class="metric">
+      <div class="num">30<span class="unit">%</span></div>
+      <div class="label">固定費占売上上限</div>
+    </div>
+    <div class="metric">
+      <div class="num">90<span class="unit">日</span></div>
+      <div class="label">回款周期预案</div>
+    </div>
+  </div>
+
+  <h3>资金管理三原则</h3>
+  <div class="grid-3">
+    <div class="card card-danger">
+      <h4>原则①：6个月生命线</h4>
+      <p style="font-size:13px;">无论売上増長多快，银行账户必须始终保有<strong>6个月固定費</strong>的现金。低于这条线立刻停止扩张。</p>
+    </div>
+    <div class="card card-info">
+      <h4>原则②：收入分配公式</h4>
+      <p style="font-size:13px;">每月收入：<br>
+      <strong>50%</strong> → 运营成本<br>
+      <strong>20%</strong> → 储备金<br>
+      <strong>20%</strong> → 再投资（AI/人才）<br>
+      <strong>10%</strong> → 社长报酬</p>
+    </div>
+    <div class="card card-success">
+      <h4>原则③：固定費控制</h4>
+      <p style="font-size:13px;">固定費（租金/人件費/ソフト）必须控制在月売上的<strong>30%以下</strong>。超过35%时必须审查削减。</p>
+    </div>
+  </div>
+
+  <h3>Year 1月度现金流预测</h3>
+  <div style="background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden;">
+    <div class="month-row">
+      <div class="month-cell">月份</div>
+      <div class="month-cell">売上目标</div>
+      <div class="month-cell">粗利(45%)</div>
+      <div class="month-cell">固定費</div>
+      <div class="month-cell">営業利益</div>
+      <div class="month-cell">累计储备</div>
+    </div>
+    <div class="month-row"><div class="month-cell">M1</div><div class="month-cell">700万</div><div class="month-cell">315万</div><div class="month-cell">350万</div><div class="month-cell" style="color:var(--danger);">▲35万</div><div class="month-cell">要注意</div></div>
+    <div class="month-row"><div class="month-cell">M2</div><div class="month-cell">800万</div><div class="month-cell">360万</div><div class="month-cell">370万</div><div class="month-cell" style="color:var(--warn);">▲10万</div><div class="month-cell">要注意</div></div>
+    <div class="month-row"><div class="month-cell">M3</div><div class="month-cell">900万</div><div class="month-cell">405万</div><div class="month-cell">380万</div><div class="month-cell" style="color:var(--success);">+25万</div><div class="month-cell">25万累计</div></div>
+    <div class="month-row"><div class="month-cell">M4</div><div class="month-cell">1,000万</div><div class="month-cell">450万</div><div class="month-cell">390万</div><div class="month-cell" style="color:var(--success);">+60万</div><div class="month-cell">85万累计</div></div>
+    <div class="month-row"><div class="month-cell">M5</div><div class="month-cell">1,100万</div><div class="month-cell">495万</div><div class="month-cell">400万</div><div class="month-cell" style="color:var(--success);">+95万</div><div class="month-cell">180万累计</div></div>
+    <div class="month-row"><div class="month-cell">M6</div><div class="month-cell">1,200万</div><div class="month-cell">540万</div><div class="month-cell">420万</div><div class="month-cell" style="color:var(--success);">+120万</div><div class="month-cell">300万累计</div></div>
+    <div class="month-row"><div class="month-cell">M7~12</div><div class="month-cell">1,200~1,500万</div><div class="month-cell">持续改善</div><div class="month-cell">控制在450万内</div><div class="month-cell">月+100~300万</div><div class="month-cell">目标1,500万</div></div>
+  </div>
+  <p style="font-size:12px; color:var(--muted); margin-top:8px;">※ M1~M2可能赤字，需要有前期储备。回款周期60~90天，实际现金入账会延迟。</p>
+
+  <h3>税务与法人戦略</h3>
+  <div class="card card-accent">
+    <ul>
+      <li>每季度与税理士面谈，及时调整役員報酬水平（节税）</li>
+      <li>法人経費の最大化：车/研修費/書籍/設備は全额経費計上</li>
+      <li>社长个人资产与法人分离：不要用个人名义借钱给公司</li>
+      <li>利益が出始めたら：小規模企業共済（月7万まで全額損金）を活用</li>
+      <li>AI設備投資：中小企業経営強化税制の活用（即時償却）</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ⑩ 风险管理 -->
+<section id="risk">
+  <h2>⑩ 風险管理計画</h2>
+  <p class="section-intro">ChatGPT方案完全没有这一部分。这是最容易被忽视、但最重要的内容。知道风险在哪里，才能不被它击倒。</p>
+
+  <h3>主要风险识别与对策</h3>
+  <div style="background:var(--card); border:1px solid var(--border); border-radius:10px; overflow:hidden; margin-bottom:20px;">
+    <div class="risk-row">
+      <div class="risk-cell">风险</div>
+      <div class="risk-cell">発生確率</div>
+      <div class="risk-cell">影響度</div>
+      <div class="risk-cell">対策</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>核心人才离职</strong>（张工等）</div>
+      <div class="risk-cell"><span class="prob-badge prob-high">高</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-high">致命</span></div>
+      <div class="risk-cell">技術のマニュアル化、複数人に分散学習、待遇改善、株式オプション検討</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>主要元请失去</strong>（1社依存）</div>
+      <div class="risk-cell"><span class="prob-badge prob-mid">中</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-high">重大</span></div>
+      <div class="risk-cell">单一客户売上占比上限30%。并行开发5社以上固定元请。</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>现金流断裂</strong></div>
+      <div class="risk-cell"><span class="prob-badge prob-mid">中</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-high">致命</span></div>
+      <div class="risk-cell">始终保持6个月储备。銀行との関係構築（融資枠事前確保）。回款周期谈判缩短。</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>品質事故</strong>（大型ミス）</div>
+      <div class="risk-cell"><span class="prob-badge prob-low">低</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-high">重大</span></div>
+      <div class="risk-cell">多重チェック体制。瑕疵担保保険。ミス発生時の即報告ルール。</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>AI导入失败/依赖</strong></div>
+      <div class="risk-cell"><span class="prob-badge prob-mid">中</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-mid">中</span></div>
+      <div class="risk-cell">AI是辅助不是替代。人工最终检查必须保留。工具失效时有手动备案。</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>社长健康/不在</strong></div>
+      <div class="risk-cell"><span class="prob-badge prob-low">低</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-high">致命</span></div>
+      <div class="risk-cell">副手培养是第一优先。知識のマニュアル化。健康管理（体检/运动）。</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>日本経済停滞/発注減</strong></div>
+      <div class="risk-cell"><span class="prob-badge prob-low">低</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-mid">中</span></div>
+      <div class="risk-cell">水道インフラは景気連動が低い。官公庁案件比率を高め景気の波を受けにくくする。</div>
+    </div>
+    <div class="risk-row">
+      <div class="risk-cell"><strong>竞争对手追上AI</strong></div>
+      <div class="risk-cell"><span class="prob-badge prob-mid">中</span></div>
+      <div class="risk-cell"><span class="prob-badge prob-mid">中</span></div>
+      <div class="risk-cell">独自データ蓄積が最大の参入障壁。早めに自社プラットフォーム化。特許検討。</div>
+    </div>
+  </div>
+
+  <h3>紧急应对手册（危机时的行动顺序）</h3>
+  <div class="grid-2">
+    <div class="card card-danger">
+      <h4>🚨 主要元请突然停发</h4>
+      <div class="timeline" style="margin-top:8px;">
+        <div class="tl-item"><div class="tl-head">24小时内</div><div class="tl-body">全员通知，冻结非必须支出，盘点现金储备</div></div>
+        <div class="tl-item"><div class="tl-head">1周内</div><div class="tl-body">紧急联络B/C级客户，寻求紧急案件</div></div>
+        <div class="tl-item"><div class="tl-head">1个月内</div><div class="tl-body">向银行申请緊急融資（提前建立关系）</div></div>
+      </div>
+    </div>
+    <div class="card card-danger">
+      <h4>🚨 核心人才突然离职</h4>
+      <div class="timeline" style="margin-top:8px;">
+        <div class="tl-item"><div class="tl-head">即时</div><div class="tl-body">知識吸収：1週間かけて全ナレッジをマニュアル化</div></div>
+        <div class="tl-item"><div class="tl-head">1个月内</div><div class="tl-body">现有人才紧急升级，外部顾问补充</div></div>
+        <div class="tl-item"><div class="tl-head">3个月内</div><div class="tl-body">完成人才补充招募</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    <p><strong>最后的话：</strong>这份计划的完成度取决于执行力，而不是计划本身的完美度。</p>
+    <p style="margin-top:8px;">「完璧な計画より、80点の計画を完璧に実行する方が100倍价値がある。」</p>
+    <p style="margin-top:8px; font-size:11px;">LANDPLUS 经营战略计划书 2025–2028 · 90%可达成版</p>
+  </div>
+</section>
+
+</div>
+
+<script>
+function show(id) {
+  document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+  window.scrollTo(0, 0);
+}
+</script>
+</body>
+</html>
